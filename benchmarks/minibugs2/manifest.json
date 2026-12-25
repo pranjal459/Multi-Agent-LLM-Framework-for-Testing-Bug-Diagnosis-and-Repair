@@ -1,0 +1,82 @@
+[
+  {
+    "name": "product_of_list",
+    "kind": "wrong-logic",
+    "tests": 5,
+    "failing_ref_tests": 4,
+    "spec_exposes_bug": true,
+    "bug": "'for n in nums:' -> 'for n in nums[1:]:'"
+  },
+  {
+    "name": "is_sorted",
+    "kind": "boundary",
+    "tests": 7,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'nums[i] > nums[i + 1]' -> 'nums[i] >= nums[i + 1]'"
+  },
+  {
+    "name": "rotate_left",
+    "kind": "edge-case",
+    "tests": 5,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'k %= len(items)' -> ''"
+  },
+  {
+    "name": "percent_change",
+    "kind": "wrong-variable",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": true,
+    "bug": "'(new - old) / old * 100' -> '(new - old) / new * 100'"
+  },
+  {
+    "name": "merge_sorted",
+    "kind": "missing-case",
+    "tests": 5,
+    "failing_ref_tests": 5,
+    "spec_exposes_bug": true,
+    "bug": "'result.extend(a[i:])\\n    result.extend(b[j:])' -> ''"
+  },
+  {
+    "name": "to_binary",
+    "kind": "missing-guard",
+    "tests": 5,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'if n == 0:\\n        return \"0\"' -> ''"
+  },
+  {
+    "name": "longest_word",
+    "kind": "boundary",
+    "tests": 5,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'len(w) > len(best)' -> 'len(w) >= len(best)'"
+  },
+  {
+    "name": "chunk_list",
+    "kind": "off-by-one",
+    "tests": 5,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'range(0, len(items), size)' -> 'range(0, len(items) - 1, size)'"
+  },
+  {
+    "name": "is_anagram",
+    "kind": "string-handling",
+    "tests": 5,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'sorted(b.replace(\" \", \"\").lower())' -> 'sorted(b.replace(\" \", \"\"))'"
+  },
+  {
+    "name": "fibonacci",
+    "kind": "off-by-one",
+    "tests": 6,
+    "failing_ref_tests": 4,
+    "spec_exposes_bug": true,
+    "bug": "'for _ in range(n):' -> 'for _ in range(n - 1):'"
+  }
+]

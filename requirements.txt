@@ -1,0 +1,10 @@
+pytest>=8.0
+langgraph>=0.2
+matplotlib>=3.7
+# LLM backends (install the ones you use)
+anthropic>=0.40
+openai>=1.40
+# API + web UI
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.35

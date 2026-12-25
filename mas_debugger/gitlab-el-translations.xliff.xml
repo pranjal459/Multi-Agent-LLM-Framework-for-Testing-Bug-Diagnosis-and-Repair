@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file original="GitLab" source-language="en" target-language="el" datatype="plaintext">
+    <body>
+      <trans-unit id="1" resname="%{boldStart}Merge with caution%{boldEnd}: Override added">
+        <source>%{boldStart}Merge with caution%{boldEnd}: Override added</source>
+        <target state="translated">%{boldStart}Συγχώνευση με προσοχή%{boldEnd}: Προστέθηκε παράκαμψη</target>
+      </trans-unit>
+      <trans-unit id="2" resname="%{boldStart}Ready to be merged with caution%{boldEnd}: Override added">
+        <source>%{boldStart}Ready to be merged with caution%{boldEnd}: Override added</source>
+        <target state="translated">%{boldStart}Έτοιμο για συγχώνευση με προσοχή%{boldEnd}: Προστέθηκε παράκαμψη</target>
+      </trans-unit>
+      <trans-unit id="3" resname="%{boldStart}Ready to merge by members who can write to the target branch.%{boldEnd}">
+        <source>%{boldStart}Ready to merge by members who can write to the target branch.%{boldEnd}</source>
+        <target state="translated">%{boldStart}Έτοιμο για συγχώνευση από μέλη με δικαίωμα εγγραφής στον κλάδο προορισμού.%{boldEnd}</target>
+      </trans-unit>
+      <trans-unit id="4" resname="%{boldStart}Ready to merge!%{boldEnd}">
+        <source>%{boldStart}Ready to merge!%{boldEnd}</source>
+        <target state="translated">%{boldStart}Έτοιμο για συγχώνευση!%{boldEnd}</target>
+      </trans-unit>
+      <trans-unit id="5" resname="%{boldStart}Status:%{boldEnd} %{value}">
+        <source>%{boldStart}Status:%{boldEnd} %{value}</source>
+        <target state="translated">%{boldStart}Κατάσταση:%{boldEnd} %{value}</target>
+      </trans-unit>
+      <trans-unit id="6" resname="%{change} vs prior">
+        <source>%{change} vs prior</source>
+        <target state="translated">%{change} έναντι προηγούμενου</target>
+      </trans-unit>
+      <trans-unit id="7" resname="%{chartTitle} no data series">
+        <source>%{chartTitle} no data series</source>
+        <target state="translated">%{chartTitle} χωρίς σειρά δεδομένων</target>
+      </trans-unit>
+      <trans-unit id="8" resname="%{child_reference} has already been added to parent %{parent_reference}.">
+        <source>%{child_reference} has already been added to parent %{parent_reference}.</source>
+        <target state="translated">Το %{child_reference} έχει ήδη προστεθεί στο γονικό %{parent_reference}.</target>
+      </trans-unit>
+      <trans-unit id="9" resname="%{codeStart}$%{codeEnd} will be treated as the start of a reference to another variable.">
+        <source>%{codeStart}$%{codeEnd} will be treated as the start of a reference to another variable.</source>
+        <target state="translated">Το %{codeStart}$%{codeEnd} θα αντιμετωπιστεί ως η αρχή αναφοράς σε άλλη μεταβλητή.</target>
+      </trans-unit>
+      <trans-unit id="10" resname="%{commitMessage}, by %{authorName}. Opens in a new window.">
+        <source>%{commitMessage}, by %{authorName}. Opens in a new window.</source>
+        <target state="translated">%{commitMessage}, από %{authorName}. Ανοίγει σε νέο παράθυρο.</target>
+      </trans-unit>
+      <trans-unit id="11" resname="%{component} is not an allowed sub claim component">
+        <source>%{component} is not an allowed sub claim component</source>
+        <target state="translated">Το %{component} δεν είναι επιτρεπτό στοιχείο δευτερεύοντος ισχυρισμού</target>
+      </trans-unit>
+      <trans-unit id="12" resname="%{contributions} on %{date}">
+        <source>%{contributions} on %{date}</source>
+        <target state="translated">%{contributions} στις %{date}</target>
+      </trans-unit>
+      <trans-unit id="13" resname="%{count} bypass %{configurations} defined:">
+        <source>%{count} bypass %{configurations} defined:</source>
+        <target state="translated">%{count} παράκαμψη %{configurations} ορίστηκαν:</target>
+      </trans-unit>
+      <trans-unit id="14" resname="%{count} item(s) could not be updated: %{errors}">
+        <source>%{count} item(s) could not be updated: %{errors}</source>
+        <target state="translated">Δεν ήταν δυνατή η ενημέρωση %{count} στοιχείου(-ων): %{errors}</target>
+      </trans-unit>
+      <trans-unit id="15" resname="%{count} open">
+        <source>%{count} open</source>
+        <target state="translated">%{count} ανοιχτά</target>
+      </trans-unit>
+      <trans-unit id="16" resname="%{days} day until tags are automatically removed">
+        <source>%{days} day until tags are automatically removed</source>
+        <target state="translated">%{days} ημέρα μέχρι την αυτόματη αφαίρεση των ετικετών</target>
+      </trans-unit>
+      <trans-unit id="17" resname="%{displayType} requires %{minDimensions} dimensions">
+        <source>%{displayType} requires %{minDimensions} dimensions</source>
+        <target state="translated">Το %{displayType} απαιτεί %{minDimensions} διαστάσεις</target>
+      </trans-unit>
+      <trans-unit id="18" resname="%{displayType} requires at least one dimension">
+        <source>%{displayType} requires at least one dimension</source>
+        <target state="translated">Το %{displayType} απαιτεί τουλάχιστον μία διάσταση</target>
+      </trans-unit>
+      <trans-unit id="19" resname="%{displayType} requires at least one metric">
+        <source>%{displayType} requires at least one metric</source>
+        <target state="translated">Το %{displayType} απαιτεί τουλάχιστον μία μέτρηση</target>
+      </trans-unit>
+      <trans-unit id="20" resname="%{displayType} supports a maximum of %{maxDimensions} dimensions">
+        <source>%{displayType} supports a maximum of %{maxDimensions} dimensions</source>
+        <target state="translated">Το %{displayType} υποστηρίζει το πολύ %{maxDimensions} διαστάσεις</target>
+      </trans-unit>
+      <trans-unit id="21" resname="%{displayType} supports exactly one dimension">
+        <source>%{displayType} supports exactly one dimension</source>
+        <target state="translated">Το %{displayType} υποστηρίζει ακριβώς μία διάσταση</target>
+      </trans-unit>
+      <trans-unit id="22" resname="%{displayType} with %{maxDimensions} dimensions supports only a single metric">
+        <source>%{displayType} with %{maxDimensions} dimensions supports only a single metric</source>
+        <target state="translated">Το %{displayType} με %{maxDimensions} διαστάσεις υποστηρίζει μόνο μία μέτρηση</target>
+      </trans-unit>
+      <trans-unit id="23" resname="%{docs_link_start}How to add certificates to your project?%{docs_link_end}">
+        <source>%{docs_link_start}How to add certificates to your project?%{docs_link_end}</source>
+        <target state="translated">%{docs_link_start}Πώς να προσθέσετε πιστοποιητικά στο έργο σας;%{docs_link_end}</target>
+      </trans-unit>
+      <trans-unit id="24" resname="%{docs_link_start}Setting up a verified domain%{docs_link_end} requires being linked to a project.">
+        <source>%{docs_link_start}Setting up a verified domain%{docs_link_end} requires being linked to a project.</source>
+        <target state="translated">Η %{docs_link_start}ρύθμιση επαληθευμένου τομέα%{docs_link_end} απαιτεί σύνδεση με ένα έργο.</target>
+      </trans-unit>
+      <trans-unit id="25" resname="%{duration}, queued for %{queuedDuration} seconds">
+        <source>%{duration}, queued for %{queuedDuration} seconds</source>
+        <target state="translated">%{duration}, σε ουρά για %{queuedDuration} δευτερόλεπτα</target>
+      </trans-unit>
+      <trans-unit id="26" resname="%{extra} more downstream pipelines">
+        <source>%{extra} more downstream pipelines</source>
+        <target state="translated">%{extra} ακόμη αγωγοί κατάντη</target>
+      </trans-unit>
+      <trans-unit id="27" resname="%{get_started}Get started with Git%{get_started_end} and learn %{git_config}how to configure it%{git_config_end}.">
+        <source>%{get_started}Get started with Git%{get_started_end} and learn %{git_config}how to configure it%{git_config_end}.</source>
+        <target state="translated">%{get_started}Ξεκινήστε με το Git%{get_started_end} και μάθετε %{git_config}πώς να το ρυθμίσετε%{git_config_end}.</target>
+      </trans-unit>
+      <trans-unit id="28" resname="%{greaterThan}99%%">
+        <source>%{greaterThan}99%%</source>
+        <target state="translated">%{greaterThan}99%%</target>
+      </trans-unit>
+      <trans-unit id="29" resname="%{group_link} added this OAuth application">
+        <source>%{group_link} added this OAuth application</source>
+        <target state="translated">Ο/Η %{group_link} πρόσθεσε αυτήν την εφαρμογή OAuth</target>
+      </trans-unit>
+      <trans-unit id="30" resname="%{group_name} moved to pending deletion.">
+        <source>%{group_name} moved to pending deletion.</source>
+        <target state="translated">Η ομάδα %{group_name} μετακινήθηκε σε εκκρεμή διαγραφή.</target>
+      </trans-unit>
+      <trans-unit id="31" resname="%{human_readable_key} exceeds %{max_value_length} characters">
+        <source>%{human_readable_key} exceeds %{max_value_length} characters</source>
+        <target state="translated">Το %{human_readable_key} υπερβαίνει τους %{max_value_length} χαρακτήρες</target>
+      </trans-unit>
+      <trans-unit id="32" resname="%{human_readable_key} is less than %{min_value_length} characters">
+        <source>%{human_readable_key} is less than %{min_value_length} characters</source>
+        <target state="translated">Το %{human_readable_key} είναι μικρότερο από %{min_value_length} χαρακτήρες</target>
+      </trans-unit>
+      <trans-unit id="33" resname="%{issuable_class_name} does not support time logs.">
+        <source>%{issuable_class_name} does not support time logs.</source>
+        <target state="translated">Το %{issuable_class_name} δεν υποστηρίζει καταγραφές χρόνου.</target>
+      </trans-unit>
+      <trans-unit id="34" resname="%{issuable_class_name} doesn&apos;t exist or you don&apos;t have permission to add timelog to it.">
+        <source>%{issuable_class_name} doesn&apos;t exist or you don&apos;t have permission to add timelog to it.</source>
+        <target state="translated">Το %{issuable_class_name} δεν υπάρχει ή δεν έχετε δικαίωμα προσθήκης καταγραφής χρόνου σε αυτό.</target>
+      </trans-unit>
+      <trans-unit id="35" resname="%{itemType} number %{itemIid}">
+        <source>%{itemType} number %{itemIid}</source>
+        <target state="translated">%{itemType} αριθμός %{itemIid}</target>
+      </trans-unit>
+      <trans-unit id="36" resname="%{item_ids} could not be removed due to insufficient permissions">
+        <source>%{item_ids} could not be removed due to insufficient permissions</source>
+        <target state="translated">Δεν ήταν δυνατή η αφαίρεση των %{item_ids} λόγω ανεπαρκών δικαιωμάτων</target>
+      </trans-unit>
+      <trans-unit id="37" resname="%{item_ids} could not be removed due to not being linked">
+        <source>%{item_ids} could not be removed due to not being linked</source>
+        <target state="translated">Δεν ήταν δυνατή η αφαίρεση των %{item_ids} επειδή δεν είναι συνδεδεμένα</target>
+      </trans-unit>
+      <trans-unit id="38" resname="%{labelName} will be permanently deleted from %{subjectName}. This cannot be undone.">
+        <source>%{labelName} will be permanently deleted from %{subjectName}. This cannot be undone.</source>
+        <target state="translated">Η ετικέτα %{labelName} θα διαγραφεί οριστικά από το %{subjectName}. Αυτή η ενέργεια δεν αναιρείται.</target>
+      </trans-unit>
+      <trans-unit id="39" resname="%{labelName} will be permanently deleted. This cannot be undone.">
+        <source>%{labelName} will be permanently deleted. This cannot be undone.</source>
+        <target state="translated">Η ετικέτα %{labelName} θα διαγραφεί οριστικά. Αυτή η ενέργεια δεν αναιρείται.</target>
+      </trans-unit>
+      <trans-unit id="40" resname="%{label_name} is locked and was not removed">
+        <source>%{label_name} is locked and was not removed</source>
+        <target state="translated">Η ετικέτα %{label_name} είναι κλειδωμένη και δεν αφαιρέθηκε</target>
+      </trans-unit>
+      <trans-unit id="41" resname="%{lessThan}1%%">
+        <source>%{lessThan}1%%</source>
+        <target state="translated">%{lessThan}1%%</target>
+      </trans-unit>
+      <trans-unit id="42" resname="%{level_name} is not allowed in a %{namespace_level_name} namespace.">
+        <source>%{level_name} is not allowed in a %{namespace_level_name} namespace.</source>
+        <target state="translated">Το %{level_name} δεν επιτρέπεται σε χώρο ονομάτων %{namespace_level_name}.</target>
+      </trans-unit>
+      <trans-unit id="43" resname="%{level_name} is not allowed since the fork source project has lower visibility.">
+        <source>%{level_name} is not allowed since the fork source project has lower visibility.</source>
+        <target state="translated">Το %{level_name} δεν επιτρέπεται επειδή το έργο προέλευσης διακλάδωσης έχει χαμηλότερη ορατότητα.</target>
+      </trans-unit>
+      <trans-unit id="44" resname="%{linkStart}Advanced search%{linkEnd} is disabled since %{ref_elem} is not the default branch. %{docs_link}">
+        <source>%{linkStart}Advanced search%{linkEnd} is disabled since %{ref_elem} is not the default branch. %{docs_link}</source>
+        <target state="translated">Η %{linkStart}Σύνθετη αναζήτηση%{linkEnd} είναι απενεργοποιημένη επειδή το %{ref_elem} δεν είναι ο προεπιλεγμένος κλάδος. %{docs_link}</target>
+      </trans-unit>
+      <trans-unit id="45" resname="%{linkStart}Advanced search%{linkEnd} is enabled.">
+        <source>%{linkStart}Advanced search%{linkEnd} is enabled.</source>
+        <target state="translated">Η %{linkStart}Σύνθετη αναζήτηση%{linkEnd} είναι ενεργοποιημένη.</target>
+      </trans-unit>
+      <trans-unit id="46" resname="%{linkStart}Embedded view%{linkEnd} powered by GLQL">
+        <source>%{linkStart}Embedded view%{linkEnd} powered by GLQL</source>
+        <target state="translated">%{linkStart}Ενσωματωμένη προβολή%{linkEnd} με τεχνολογία GLQL</target>
+      </trans-unit>
+      <trans-unit id="47" resname="%{link_start}Visit your account settings%{link_end} to manage your passkeys and other authentication methods.">
+        <source>%{link_start}Visit your account settings%{link_end} to manage your passkeys and other authentication methods.</source>
+        <target state="translated">%{link_start}Επισκεφθείτε τις ρυθμίσεις λογαριασμού σας%{link_end} για να διαχειριστείτε τα κλειδιά πρόσβασης και άλλες μεθόδους ελέγχου ταυτότητας.</target>
+      </trans-unit>
+      <trans-unit id="48" resname="%{link}How to use SSH keys%{link_end}?">
+        <source>%{link}How to use SSH keys%{link_end}?</source>
+        <target state="translated">%{link}Πώς να χρησιμοποιήσετε κλειδιά SSH%{link_end};</target>
+      </trans-unit>
+      <trans-unit id="49" resname="%{list} list help popover">
+        <source>%{list} list help popover</source>
+        <target state="translated">Αναδυόμενο βοήθειας λίστας %{list}</target>
+      </trans-unit>
+      <trans-unit id="50" resname="%{loadedProjects} of %{totalProjectsCount} %{projects} loaded">
+        <source>%{loadedProjects} of %{totalProjectsCount} %{projects} loaded</source>
+        <target state="translated">Φορτώθηκαν %{loadedProjects} από %{totalProjectsCount} %{projects}</target>
+      </trans-unit>
+      <trans-unit id="51" resname="%{mergeLength}/%{usersLength} can merge">
+        <source>%{mergeLength}/%{usersLength} can merge</source>
+        <target state="translated">%{mergeLength}/%{usersLength} μπορούν να συγχωνεύσουν</target>
+      </trans-unit>
+      <trans-unit id="52" resname="%{name} feature flag status">
+        <source>%{name} feature flag status</source>
+        <target state="translated">Κατάσταση σημαίας λειτουργίας %{name}</target>
+      </trans-unit>
+      <trans-unit id="53" resname="%{numOfSteps} steps across %{numOfFiles} files">
+        <source>%{numOfSteps} steps across %{numOfFiles} files</source>
+        <target state="translated">%{numOfSteps} βήματα σε %{numOfFiles} αρχεία</target>
+      </trans-unit>
+      <trans-unit id="54" resname="%{number} options selected">
+        <source>%{number} options selected</source>
+        <target state="translated">Επιλέχθηκαν %{number} επιλογές</target>
+      </trans-unit>
+      <trans-unit id="55" resname="%{owner} %{created_date} ago.">
+        <source>%{owner} %{created_date} ago.</source>
+        <target state="translated">%{owner} πριν από %{created_date}.</target>
+      </trans-unit>
+      <trans-unit id="56" resname="%{owner} added this OAuth application %{created_date} ago.">
+        <source>%{owner} added this OAuth application %{created_date} ago.</source>
+        <target state="translated">Ο/Η %{owner} πρόσθεσε αυτήν την εφαρμογή OAuth πριν από %{created_date}.</target>
+      </trans-unit>
+      <trans-unit id="57" resname="%{parent_type} items cannot have %{child_type} items as children">
+        <source>%{parent_type} items cannot have %{child_type} items as children</source>
+        <target state="translated">Τα στοιχεία %{parent_type} δεν μπορούν να έχουν στοιχεία %{child_type} ως θυγατρικά</target>
+      </trans-unit>
+      <trans-unit id="58" resname="%{path} doesn&apos;t exist on %{ref}, so you&apos;re viewing the root of %{ref}.">
+        <source>%{path} doesn&apos;t exist on %{ref}, so you&apos;re viewing the root of %{ref}.</source>
+        <target state="translated">Η διαδρομή %{path} δεν υπάρχει στο %{ref}, επομένως βλέπετε τη ρίζα του %{ref}.</target>
+      </trans-unit>
+      <trans-unit id="59" resname="%{permission} information">
+        <source>%{permission} information</source>
+        <target state="translated">Πληροφορίες %{permission}</target>
+      </trans-unit>
+      <trans-unit id="60" resname="%{placeholder} is not a valid color mode">
+        <source>%{placeholder} is not a valid color mode</source>
+        <target state="translated">Το %{placeholder} δεν είναι έγκυρη λειτουργία χρώματος</target>
+      </trans-unit>
+      <trans-unit id="61" resname="%{primary} by %{secondary}">
+        <source>%{primary} by %{secondary}</source>
+        <target state="translated">%{primary} από %{secondary}</target>
+      </trans-unit>
+      <trans-unit id="62" resname="%{project_name} moved to pending deletion.">
+        <source>%{project_name} moved to pending deletion.</source>
+        <target state="translated">Το έργο %{project_name} μετακινήθηκε σε εκκρεμή διαγραφή.</target>
+      </trans-unit>
+      <trans-unit id="63" resname="%{project_name} project members">
+        <source>%{project_name} project members</source>
+        <target state="translated">Μέλη έργου %{project_name}</target>
+      </trans-unit>
+      <trans-unit id="64" resname="%{project_path} is a project that you can use to add a README to your GitLab profile. Create a public project and initialize the repository with a README to get started. %{help_link_start}Learn more%{help_link_end}.">
+        <source>%{project_path} is a project that you can use to add a README to your GitLab profile. Create a public project and initialize the repository with a README to get started. %{help_link_start}Learn more%{help_link_end}.</source>
+        <target state="translated">Το %{project_path} είναι ένα έργο που μπορείτε να χρησιμοποιήσετε για να προσθέσετε ένα README στο προφίλ σας στο GitLab. Δημιουργήστε ένα δημόσιο έργο και αρχικοποιήστε το αποθετήριο με ένα README για να ξεκινήσετε. %{help_link_start}Μάθετε περισσότερα%{help_link_end}.</target>
+      </trans-unit>
+      <trans-unit id="65" resname="%{reason_text} Manage all notifications: %{manage_notifications_url} | Help: %{help_url}">
+        <source>%{reason_text} Manage all notifications: %{manage_notifications_url} | Help: %{help_url}</source>
+        <target state="translated">%{reason_text} Διαχείριση όλων των ειδοποιήσεων: %{manage_notifications_url} | Βοήθεια: %{help_url}</target>
+      </trans-unit>
+      <trans-unit id="66" resname="%{reason_text} Unsubscribe from this thread: %{unsubscribe_url} | Manage all notifications: %{manage_notifications_url} | Help: %{help_url}">
+        <source>%{reason_text} Unsubscribe from this thread: %{unsubscribe_url} | Manage all notifications: %{manage_notifications_url} | Help: %{help_url}</source>
+        <target state="translated">%{reason_text} Κατάργηση εγγραφής από αυτό το νήμα: %{unsubscribe_url} | Διαχείριση όλων των ειδοποιήσεων: %{manage_notifications_url} | Βοήθεια: %{help_url}</target>
+      </trans-unit>
+      <trans-unit id="67" resname="%{redirect_link_start}Click here to redirect to %{redirect_uri_val}%{redirect_link_end}">
+        <source>%{redirect_link_start}Click here to redirect to %{redirect_uri_val}%{redirect_link_end}</source>
+        <target state="translated">%{redirect_link_start}Κάντε κλικ εδώ για ανακατεύθυνση στο %{redirect_uri_val}%{redirect_link_end}</target>
+      </trans-unit>
+      <trans-unit id="68" resname="%{relation_type} epic does not exist.">
+        <source>%{relation_type} epic does not exist.</source>
+        <target state="translated">Το επικό %{relation_type} δεν υπάρχει.</target>
+      </trans-unit>
+      <trans-unit id="69" resname="%{relation_type} epic is not present.">
+        <source>%{relation_type} epic is not present.</source>
+        <target state="translated">Το επικό %{relation_type} δεν υπάρχει.</target>
+      </trans-unit>
+      <trans-unit id="70" resname="%{requester_name} tried to invite the following users to the %{project_or_group}, but your namespace has no available seats.">
+        <source>%{requester_name} tried to invite the following users to the %{project_or_group}, but your namespace has no available seats.</source>
+        <target state="translated">Ο/Η %{requester_name} προσπάθησε να προσκαλέσει τους ακόλουθους χρήστες στο %{project_or_group}, αλλά ο χώρος ονομάτων σας δεν έχει διαθέσιμες θέσεις.</target>
+      </trans-unit>
+      <trans-unit id="71" resname="%{requester_name} tried to invite the following users to the %{strong_start}%{project_or_group}%{strong_end} %{project_or_group_label}, but your namespace has no available seats.">
+        <source>%{requester_name} tried to invite the following users to the %{strong_start}%{project_or_group}%{strong_end} %{project_or_group_label}, but your namespace has no available seats.</source>
+        <target state="translated">Ο/Η %{requester_name} προσπάθησε να προσκαλέσει τους ακόλουθους χρήστες στο %{strong_start}%{project_or_group}%{strong_end} %{project_or_group_label}, αλλά ο χώρος ονομάτων σας δεν έχει διαθέσιμες θέσεις.</target>
+      </trans-unit>
+      <trans-unit id="72" resname="%{resolvedDiscussionsCount} of %{resolvableDiscussionsCount}">
+        <source>%{resolvedDiscussionsCount} of %{resolvableDiscussionsCount}</source>
+        <target state="translated">%{resolvedDiscussionsCount} από %{resolvableDiscussionsCount}</target>
+      </trans-unit>
+      <trans-unit id="73" resname="%{resource} information">
+        <source>%{resource} information</source>
+        <target state="translated">Πληροφορίες %{resource}</target>
+      </trans-unit>
+      <trans-unit id="74" resname="%{retryButtonStart}Try again%{retryButtonEnd} or %{newFileButtonStart}attach a new file%{newFileButtonEnd}.">
+        <source>%{retryButtonStart}Try again%{retryButtonEnd} or %{newFileButtonStart}attach a new file%{newFileButtonEnd}.</source>
+        <target state="translated">%{retryButtonStart}Δοκιμάστε ξανά%{retryButtonEnd} ή %{newFileButtonStart}επισυνάψτε ένα νέο αρχείο%{newFileButtonEnd}.</target>
+      </trans-unit>
+      <trans-unit id="75" resname="%{rotation} has been recalculated with the remaining participants. Please review the new setup for %{rotation_link}. It is recommended that you reach out to the current on-call responder to ensure continuity of on-call coverage.">
+        <source>%{rotation} has been recalculated with the remaining participants. Please review the new setup for %{rotation_link}. It is recommended that you reach out to the current on-call responder to ensure continuity of on-call coverage.</source>
+        <target state="translated">Η %{rotation} επανυπολογίστηκε με τους υπόλοιπους συμμετέχοντες. Ελέγξτε τη νέα ρύθμιση για το %{rotation_link}. Συνιστάται να επικοινωνήσετε με τον τρέχοντα υπεύθυνο εφημερίας για τη διασφάλιση της συνέχειας της κάλυψης.</target>
+      </trans-unit>
+      <trans-unit id="76" resname="%{rotation} has been recalculated with the remaining participants. Please review the new setup for %{rotation}. It is recommended that you reach out to the current on-call responder to ensure continuity of on-call coverage.">
+        <source>%{rotation} has been recalculated with the remaining participants. Please review the new setup for %{rotation}. It is recommended that you reach out to the current on-call responder to ensure continuity of on-call coverage.</source>
+        <target state="translated">Η %{rotation} επανυπολογίστηκε με τους υπόλοιπους συμμετέχοντες. Ελέγξτε τη νέα ρύθμιση για το %{rotation}. Συνιστάται να επικοινωνήσετε με τον τρέχοντα υπεύθυνο εφημερίας για τη διασφάλιση της συνέχειας της κάλυψης.</target>
+      </trans-unit>
+      <trans-unit id="77" resname="%{saml_link_start}SAML%{saml_link_end}/%{scim_link_start}SCIM%{scim_link_end} provisioning is active. With restricted access turned on and if no seats are available, new users provisioned through SAML/SCIM are assigned the non-billable Minimal Access role.">
+        <source>%{saml_link_start}SAML%{saml_link_end}/%{scim_link_start}SCIM%{scim_link_end} provisioning is active. With restricted access turned on and if no seats are available, new users provisioned through SAML/SCIM are assigned the non-billable Minimal Access role.</source>
+        <target state="translated">Η παροχή %{saml_link_start}SAML%{saml_link_end}/%{scim_link_start}SCIM%{scim_link_end} είναι ενεργή. Με ενεργοποιημένη την περιορισμένη πρόσβαση και εάν δεν υπάρχουν διαθέσιμες θέσεις, στους νέους χρήστες που παρέχονται μέσω SAML/SCIM εκχωρείται ο μη χρεώσιμος ρόλος Ελάχιστης Πρόσβασης.</target>
+      </trans-unit>
+      <trans-unit id="78" resname="%{section}, matching files: %{patterns}">
+        <source>%{section}, matching files: %{patterns}</source>
+        <target state="translated">%{section}, αρχεία που ταιριάζουν: %{patterns}</target>
+      </trans-unit>
+      <trans-unit id="79" resname="%{service_url} is not a valid URL.">
+        <source>%{service_url} is not a valid URL.</source>
+        <target state="translated">Το %{service_url} δεν είναι έγκυρο URL.</target>
+      </trans-unit>
+      <trans-unit id="80" resname="%{source} %{copyButton} into %{target} %{targetCopyButton}">
+        <source>%{source} %{copyButton} into %{target} %{targetCopyButton}</source>
+        <target state="translated">%{source} %{copyButton} στο %{target} %{targetCopyButton}</target>
+      </trans-unit>
+      <trans-unit id="81" resname="%{spammable_titlecase} was submitted to Akismet successfully.">
+        <source>%{spammable_titlecase} was submitted to Akismet successfully.</source>
+        <target state="translated">Το %{spammable_titlecase} υποβλήθηκε με επιτυχία στο Akismet.</target>
+      </trans-unit>
+      <trans-unit id="82" resname="%{completedCount} of %{count} checklist item completed [one]">
+        <source>%{completedCount} of %{count} checklist item completed</source>
+        <target state="translated">Ολοκληρώθηκε %{completedCount} από %{count} στοιχείο λίστας ελέγχου</target>
+      </trans-unit>
+      <trans-unit id="83" resname="%{completedCount} of %{count} checklist item completed [other]">
+        <source>%{completedCount} of %{count} checklist item completed</source>
+        <target state="translated">Ολοκληρώθηκαν %{completedCount} από %{count} στοιχεία λίστας ελέγχου</target>
+      </trans-unit>
+      <!-- Remaining plural trans-units (84–117) follow the same one/other pattern -->
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,226 @@
+[
+  {
+    "name": "average",
+    "kind": "missing-guard",
+    "tests": 4,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'if not nums:\\n        return 0' -> ''"
+  },
+  {
+    "name": "sum_to_n",
+    "kind": "off-by-one",
+    "tests": 4,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": true,
+    "bug": "'range(1, n + 1)' -> 'range(1, n)'"
+  },
+  {
+    "name": "is_adult",
+    "kind": "boundary",
+    "tests": 4,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'>= 18' -> '> 18'"
+  },
+  {
+    "name": "last_element",
+    "kind": "off-by-one",
+    "tests": 4,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": true,
+    "bug": "'return items[len(items) - 1]' -> 'return items[len(items)]'"
+  },
+  {
+    "name": "celsius_to_f",
+    "kind": "wrong-operator",
+    "tests": 4,
+    "failing_ref_tests": 4,
+    "spec_exposes_bug": true,
+    "bug": "'+ 32' -> '- 32'"
+  },
+  {
+    "name": "factorial",
+    "kind": "off-by-one",
+    "tests": 5,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": true,
+    "bug": "'range(2, n + 1)' -> 'range(2, n)'"
+  },
+  {
+    "name": "is_palindrome",
+    "kind": "string-handling",
+    "tests": 5,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'ch.lower() for ch' -> 'ch for ch'"
+  },
+  {
+    "name": "fizzbuzz",
+    "kind": "wrong-order",
+    "tests": 4,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'if i % 15 == 0:\\n            out.append(\"FizzBuzz\")\\n        elif i % 3 == 0:\\n            out.append(\"Fizz\")' -> 'if i % 3 == 0:\\n            out.append(\"Fizz\")\\n        elif i % 15 == 0:\\n            out.append(\"FizzBuzz\")'"
+  },
+  {
+    "name": "max_of_list",
+    "kind": "wrong-init",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'best = nums[0]' -> 'best = 0'"
+  },
+  {
+    "name": "count_vowels",
+    "kind": "string-handling",
+    "tests": 5,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'ch.lower() in' -> 'ch in'"
+  },
+  {
+    "name": "binary_search",
+    "kind": "boundary",
+    "tests": 5,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'while lo <= hi:' -> 'while lo < hi:'"
+  },
+  {
+    "name": "gcd",
+    "kind": "infinite-recursion",
+    "tests": 5,
+    "failing_ref_tests": 4,
+    "spec_exposes_bug": true,
+    "bug": "'gcd(b, a % b)' -> 'gcd(a % b, b)'"
+  },
+  {
+    "name": "reverse_words",
+    "kind": "string-handling",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'sentence.split()' -> 'sentence.split(\" \")'"
+  },
+  {
+    "name": "flatten",
+    "kind": "wrong-logic",
+    "tests": 5,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": true,
+    "bug": "'result.extend(flatten(item))' -> 'result.append(flatten(item))'"
+  },
+  {
+    "name": "second_largest",
+    "kind": "edge-case",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'sorted(set(nums))' -> 'sorted(nums)'"
+  },
+  {
+    "name": "clamp",
+    "kind": "wrong-variable",
+    "tests": 4,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": true,
+    "bug": "'min(max(x, low), high)' -> 'max(min(x, low), high)'"
+  },
+  {
+    "name": "is_prime",
+    "kind": "off-by-one",
+    "tests": 8,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": false,
+    "bug": "'int(n ** 0.5) + 1' -> 'int(n ** 0.5)'"
+  },
+  {
+    "name": "collatz_steps",
+    "kind": "wrong-operator",
+    "tests": 4,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": true,
+    "bug": "'n = 3 * n + 1' -> 'n = 3 * n - 1'"
+  },
+  {
+    "name": "running_total",
+    "kind": "wrong-operator",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": true,
+    "bug": "'total += n' -> 'total = n'"
+  },
+  {
+    "name": "remove_duplicates",
+    "kind": "wrong-logic",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'seen = set()\\n    out = []\\n    for x in items:\\n        if x not in seen:\\n            seen.add(x)\\n            out.append(x)\\n    return out' -> 'return list(set(items))'"
+  },
+  {
+    "name": "capitalize_words",
+    "kind": "string-handling",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": true,
+    "bug": "'w.capitalize()' -> 'w[:1].upper() + w[1:]'"
+  },
+  {
+    "name": "transpose",
+    "kind": "wrong-variable",
+    "tests": 3,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'for c in range(cols)' -> 'for c in range(rows)'"
+  },
+  {
+    "name": "invert_dict",
+    "kind": "wrong-logic",
+    "tests": 3,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'inv.setdefault(v, []).append(k)' -> 'inv[v] = [k]'"
+  },
+  {
+    "name": "median",
+    "kind": "missing-case",
+    "tests": 4,
+    "failing_ref_tests": 2,
+    "spec_exposes_bug": false,
+    "bug": "'return (s[mid - 1] + s[mid]) / 2' -> 'return s[mid]'"
+  },
+  {
+    "name": "is_leap_year",
+    "kind": "wrong-logic",
+    "tests": 6,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'(year % 100 != 0 or year % 400 == 0)' -> 'year % 100 != 0'"
+  },
+  {
+    "name": "withdraw",
+    "kind": "boundary",
+    "tests": 4,
+    "failing_ref_tests": 1,
+    "spec_exposes_bug": false,
+    "bug": "'amount > balance' -> 'amount >= balance'"
+  },
+  {
+    "name": "digit_sum",
+    "kind": "infinite-loop",
+    "tests": 4,
+    "failing_ref_tests": 3,
+    "spec_exposes_bug": true,
+    "bug": "'n //= 10' -> ''"
+  },
+  {
+    "name": "count_words",
+    "kind": "string-handling",
+    "tests": 5,
+    "failing_ref_tests": 4,
+    "spec_exposes_bug": false,
+    "bug": "'text.split()' -> 'text.split(\" \")'"
+  }
+]

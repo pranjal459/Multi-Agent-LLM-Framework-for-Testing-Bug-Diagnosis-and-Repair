@@ -1,0 +1,10 @@
+suite,bug,kind,system,group,repeat,detected,verified,repaired,false_claim,exec_ok,regressions,attempts,time_s,tests_generated,patch_lines,llm_calls,tokens_in,tokens_out,cost,outcome,error
+minibugs,average,missing-guard,Traditional testing,main,1,True,,False,False,True,0,0,1.89,4,0,0,0,0,0.0,detect_only,
+minibugs,average,missing-guard,Single-agent,main,1,,,True,False,True,0,1,12.8,0,6,1,160,88,0.0,unverified,
+minibugs,average,missing-guard,Multi-agent,main,1,True,False,True,False,True,0,5,39.18,14,4,11,7952,1273,0.0,limit,
+minibugs,binary_search,boundary,Traditional testing,main,1,False,,False,False,True,0,0,1.84,7,0,0,0,0,0.0,detect_only,
+minibugs,binary_search,boundary,Single-agent,main,1,,,True,False,True,0,1,5.53,0,2,1,288,164,0.0,unverified,
+minibugs,binary_search,boundary,Multi-agent,main,1,True,False,True,False,True,0,5,50.22,10,4,11,8659,1903,0.0,limit,
+minibugs,capitalize_words,string-handling,Traditional testing,main,1,True,,False,False,True,0,0,1.94,3,0,0,0,0,0.0,detect_only,
+minibugs,capitalize_words,string-handling,Single-agent,main,1,,,True,False,True,0,1,3.55,0,4,1,146,58,0.0,unverified,
+minibugs,capitalize_words,string-handling,Multi-agent,main,1,True,False,True,False,True,0,5,31.97,11,4,11,7428,1031,0.0,limit,
