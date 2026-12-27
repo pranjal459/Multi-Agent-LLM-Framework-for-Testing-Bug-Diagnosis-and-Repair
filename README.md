@@ -123,4 +123,4 @@ Dockerfile            isolated execution
 
 ## Author
 
-Ayush, B.Tech CSE (2023-2027), IET MJP Rohilkhand University.
+Pranjal Yadav B.Tech CSE (2023-2027), IET MJP Rohilkhand University.
