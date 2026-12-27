@@ -1,4 +1,3 @@
-
 import os
 
 import streamlit as st
@@ -13,13 +12,15 @@ st.title("Multi-Agent LLM Framework for Testing, Bug Diagnosis and Repair")
 st.caption("Code Analysis → Test Generation → run tests → Bug Diagnosis → Repair → Verification (loop). "
            "The Verification agent executes every patch; it never just asks a model if the fix looks right.")
 
+PUBLIC_DEMO = os.environ.get("MAS_PUBLIC_DEMO", "0") == "1"  # set to 1 on the hosted site: no custom code, Groq default
 bugs = {b.name: b for s in ("minibugs", "minibugs2") for b in load_suite(s)}
 with st.sidebar:
     st.header("Settings")
-    choice = st.selectbox("Buggy program", list(bugs) + ["Custom code"])
+    choice = st.selectbox("Buggy program", list(bugs) if PUBLIC_DEMO else list(bugs) + ["Custom code"])
     system_name = st.radio("System", ["Multi-agent (proposed)", "Multi-agent (improved)", "Single-agent (baseline)",
                                       "Traditional testing (baseline A)"])
-    provider = st.selectbox("Agents backend", ["offline", "anthropic", *PRESETS])
+    _prov = ["offline", "anthropic", *PRESETS]
+    provider = st.selectbox("Agents backend", _prov, index=_prov.index("groq") if PUBLIC_DEMO and "groq" in _prov else 0)
     model = st.text_input("Model name", value="claude-haiku-5-5" if provider == "anthropic" else "",
                           disabled=provider == "offline")
     max_attempts = st.slider("Repair attempts", 1, 8, 5)
